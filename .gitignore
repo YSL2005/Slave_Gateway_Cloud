@@ -1,0 +1,29 @@
+# ---- Keil MDK 构建产物 ----
+MDK-ARM/template/
+MDK-ARM/*.bak*
+MDK-ARM/build_verify.log
+*.o
+*.crf
+*.d
+*.axf
+*.hex
+*.map
+*.lst
+*.dep
+*.lnp
+*.iex
+*.sct.Bak
+
+# ---- 个人 IDE 配置（布局、断点，不必共享）----
+*.uvguix.*
+*.uvoptx.bak
+.vscode/
+
+# ---- 临时文件 ----
+*.tmp
+*.log
+~$*
+
+# ---- 保留 ----
+!docs/**/*.md
+!tools/*.py
